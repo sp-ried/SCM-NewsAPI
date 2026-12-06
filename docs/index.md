@@ -1,7 +1,7 @@
 # SCM News Übersicht
 # News-Übersicht
 
-*Stand: 2026-12-05 14:13 UTC*
+*Stand: 2026-12-06 14:18 UTC*
 
 | Keyword | Headline | Link |
 |---|---|---|
@@ -11,15 +11,13 @@
 | Containerfracht | *(keine Treffer heute)* | -*- |
 | Seefracht | *(keine Treffer heute)* | -*- |
 | Luftfracht | Grosser Fund am Flughafen Zürich: Zoll und Polizei beschlagnahmen eine Tonne Marihuana | https://www.tagesanzeiger.ch/marihuana-zoll-findet-1000-kilo-am-flughafen-zuerich-564358308490 |
-| Luftfracht | Russland-Firmen an Flughafen Leipzig: kritische Sicherheitslücke enthüllt! | https://www.bild.de/politik/inland/russland-firmen-an-flughafen-leipzig-kritische-sicherheitsluecke-enthuellt-6b0bd558d8d5d6961b708557 |
-| Lieferzeit | Autobauer: Lieferzeit 1 Jahr – E-Auto-Boom überfordert deutsche Hersteller | https://www.handelsblatt.com/unternehmen/industrie/autobauer-lieferzeit-1-jahr-e-auto-boom-ueberfordert-deutsche-hersteller/100268727.html |
-| Lieferzeit | Auto: 21 Monate Lieferzeit? Elektro-Boom überfordert deutsche Hersteller | https://www.handelsblatt.com/unternehmen/industrie/auto-21-monate-lieferzeit-elektro-boom-ueberfordert-deutsche-hersteller/100268727.html |
 | Lieferzeit | Autobauer: Der Elektro-Boom überfordert deutsche Hersteller | https://www.handelsblatt.com/unternehmen/industrie/autobauer-der-elektro-boom-ueberfordert-deutsche-hersteller/100268727.html |
 | Lieferzeit | Autobauer: Wie der Elektro-Boom deutsche Hersteller überfordert | https://www.handelsblatt.com/unternehmen/industrie/autobauer-wie-der-elektro-boom-deutsche-hersteller-ueberfordert/100268727.html |
 | Lieferzeit | Warum Transformatoren Siemens Energy in Saudi-Arabien jetzt Milliarden einbringen könnten | https://www.hna.de/wirtschaft/siemens-energy-in-saudi-arabien-milliarden-deal-um-stromnetze-zr-94616238.html |
 | Lieferzeit | Warum Transformatoren Siemens Energy in Saudi-Arabien jetzt Milliarden einbringen könnten | https://www.merkur.de/wirtschaft/siemens-energy-in-saudi-arabien-milliarden-deal-um-stromnetze-zr-94616238.html |
 | Lieferzeit | Transformatoren: Siemens Energy erzielt Milliarden-Deal in Saudi-Arabien | https://www.wiwo.de/unternehmen/energie/transformatoren-siemens-energy-erzielt-milliarden-deal-in-saudi-arabien/100273779.html |
 | Lieferzeit | Energietechnik: Siemens Energy bekommt Milliarden-Auftrag aus Saudi-Arabien | https://www.handelsblatt.com/unternehmen/industrie/energietechnik-siemens-energy-bekommt-milliarden-auftrag-aus-saudi-arabien/100273760.html |
+| Lieferzeit | Deutsche Autobauer lassen Käufer monatelang auf Stromer warten | https://www.blick.ch/wirtschaft/e-autos-china-ist-bei-lieferung-doppelt-so-schnell-wie-vw-und-co/ylppxk0 |
 | Lieferkette | Anhörung im US-Senat: Huang und die „undichte“ Lieferkette | https://orf.at/stories/3450017/ |
 | Lieferkette | Nvidia-Affäre: Jensen Huang räumt Schmuggel von KI-Chips ins Ausland ein | https://www.manager-magazin.de/unternehmen/nvidia-chef-huang-geht-von-schmuggel-von-ki-chips-aus-a-ec2f631d-6123-48c9-b383-854cf4774e6c |
 | Lieferkette | Festkörperbatterie: Autogiganten wollen raus aus Chinas Abhängigkeit | https://www.merkur.de/wirtschaft/festkoerperbatterie-autobauer-wollen-weg-von-china-94624460.html |
@@ -36,5 +34,4 @@
 | PCB | Monsanto: Bayer-Tochter zahlt im PCB-Streit bis zu 67 Millionen Dollar | https://www.wiwo.de/politik/ausland/monsanto-bayer-tochter-zahlt-im-pcb-streit-bis-zu-67-millionen-dollar/100274334.html |
 | PCB | Chemikalien: Bayer-Tochter Monsanto zahlt im PCB-Streit bis zu 67 Millionen Dollar an US-Bundesstaat | https://www.handelsblatt.com/unternehmen/chemikalien-bayer-tochter-monsanto-zahlt-im-pcb-streit-bis-zu-67-millionen-dollar-an-us-bundesstaat/100274266.html |
 | PCB | Bayer-Aktie etwas leichter: Konzern erzielt Einigung mit weiterem US-Bundesstaat | https://www.finanzen.net/nachricht/aktien/vergleichsvereinbarung-bayer-aktie-gibt-ab-millionenvergleich-im-us-rechtsstreit-um-pcb-16098118 |
-| PCB | Straffere Timings und überarbeitete Kühlung: Origin Code kündigt Vortex Evo an – Hardwareluxx | https://www.hardwareluxx.de/index.php/news/hardware/arbeitsspeicher/71122-straffere-timings-und-ueberarbeitete-kuehlung-origin-code-kuendigt-vortex-evo-an.html |
 | Materialknappheit | *(keine Treffer heute)* | -*- |
