@@ -1,7 +1,7 @@
 # SCM News Übersicht
 # News-Übersicht
 
-*Stand: 2026-12-07 16:52 UTC*
+*Stand: 2026-12-08 16:34 UTC*
 
 | Keyword | Headline | Link |
 |---|---|---|
@@ -13,19 +13,15 @@
 | Seefracht | *(keine Treffer heute)* | -*- |
 | Luftfracht | Grosser Fund am Flughafen Zürich: Zoll und Polizei beschlagnahmen eine Tonne Marihuana | https://www.tagesanzeiger.ch/marihuana-zoll-findet-1000-kilo-am-flughafen-zuerich-564358308490 |
 | Lieferzeit | Autobauer: Der Elektro-Boom überfordert deutsche Hersteller | https://www.handelsblatt.com/unternehmen/industrie/autobauer-der-elektro-boom-ueberfordert-deutsche-hersteller/100268727.html |
-| Lieferzeit | Autobauer: Wie der Elektro-Boom deutsche Hersteller überfordert | https://www.handelsblatt.com/unternehmen/industrie/autobauer-wie-der-elektro-boom-deutsche-hersteller-ueberfordert/100268727.html |
-| Lieferzeit | Warum Transformatoren Siemens Energy in Saudi-Arabien jetzt Milliarden einbringen könnten | https://www.hna.de/wirtschaft/siemens-energy-in-saudi-arabien-milliarden-deal-um-stromnetze-zr-94616238.html |
-| Lieferzeit | Warum Transformatoren Siemens Energy in Saudi-Arabien jetzt Milliarden einbringen könnten | https://www.merkur.de/wirtschaft/siemens-energy-in-saudi-arabien-milliarden-deal-um-stromnetze-zr-94616238.html |
 | Lieferkette | Anhörung im US-Senat: Huang und die „undichte“ Lieferkette | https://orf.at/stories/3450017/ |
 | Lieferkette | Nvidia-Affäre: Jensen Huang räumt Schmuggel von KI-Chips ins Ausland ein | https://www.manager-magazin.de/unternehmen/nvidia-chef-huang-geht-von-schmuggel-von-ki-chips-aus-a-ec2f631d-6123-48c9-b383-854cf4774e6c |
+| Lieferkette | Infosys und die TITAN Group gehen eine strategische Partnerschaft ein, um die KI-gesteuerte digitale Transformation schneller zu realisieren | https://www.prnewswire.com/news-releases/infosys-und-die-titan-group-gehen-eine-strategische-partnerschaft-ein-um-die-ki-gesteuerte-digitale-transformation-schneller-zu-realisieren-302960376.html |
 | Lieferkette | Silnexa Medical ernennt Rian Seger zum Chief Executive Officerstandsvorsitzenden | https://www.prnewswire.com/news-releases/silnexa-medical-ernennt-rian-seger-zum-chief-executive-officerstandsvorsitzenden-302958544.html |
 | Lieferkette | Festkörperbatterie: Autogiganten wollen raus aus Chinas Abhängigkeit | https://www.merkur.de/wirtschaft/festkoerperbatterie-autobauer-wollen-weg-von-china-94624460.html |
 | Lieferkette | Rüstungsindustrie: Steyr Motors erwartet Wachstumsschub durch US-Drohnenbauer | https://www.handelsblatt.com/unternehmen/industrie/ruestungsindustrie-steyr-motors-erwartet-wachstumsschub-durch-us-drohnenbauer/100275120.html |
 | Lieferkette | Befragung im US-Senat: Nvidia-Chef Jensen Huang geht von Schmuggel von Chips aus | https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe-a-72b10886-c387-4244-9362-237123861e48 |
 | Lieferkette | "Ich hätte vorsichtiger sein müssen": Nvidia-Chef Huang unter Druck im Senat | https://www.wallstreet-online.de/nachricht/21788198-ceo-kreuzfeuer-ich-vorsichtiger-muessen-nvidia-chef-huang-druck-senat |
-| Lieferkette | Alnatura baut Verfügbarkeit aus   Investitionen stellen Weichen für erfolgreiche Zukunft / Neue Handelspartnerschaften, Ausbau der Märkte und gezielte Förderung des Biolandbaus | https://www.presseportal.de/pm/82331/6403361 |
-| Elektronikfertigung | Bayerns Kampfansage an Elon Musk: Markus Söder eröffnet neue Raketenfabrik von Isar Aerospace | https://www.merkur.de/bayern/radi-und-rakete-markus-soeder-fordert-elon-musk-im-all-heraus-zr-94616662.html |
-| Elektronikfertigung | Bayerns Kampfansage an Elon Musk: Markus Söder eröffnet neue Raketenfabrik von Isar Aerospace | https://www.hna.de/welt/radi-und-rakete-markus-soeder-fordert-elon-musk-im-all-heraus-zr-94616662.html |
+| Elektronikfertigung | *(keine Treffer heute)* | -*- |
 | Elektronikkomponent | *(keine Treffer heute)* | -*- |
 | PCB | Bayer zahlt Kansas im PCB-Streit bis zu 67 Mill. Dollar   Börsen-Zeitung | https://www.boersen-zeitung.de/unternehmen-branchen/bayer-zahlt-kansas-im-pcb-streit-bis-zu-67-mill-dollar |
 | PCB | Bayer: PCB-Klagen könnten das nächste Millionen-Risiko werden | https://www.wiwo.de/unternehmen/industrie/bayer-pcb-klagen-koennten-das-naechste-millionen-risiko-werden/100274381.html |
