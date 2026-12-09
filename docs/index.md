@@ -1,31 +1,25 @@
 # SCM News Übersicht
 # News-Übersicht
 
-*Stand: 2026-12-08 16:34 UTC*
+*Stand: 2026-12-09 18:51 UTC*
 
 | Keyword | Headline | Link |
 |---|---|---|
 | supply chain | Asklepios Swiss Supply AG startet Geschäftstätigkeit in der Schweiz | https://www.presseportal.de/pm/65048/6403870 |
 | supply chain | Arbonia-Aktie: Neuen operativen Leiter zum Jahreswechsel ernannt | https://www.finanzen.ch/nachrichten/aktien/arbonia-aktie-neuen-operativen-leiter-zum-jahreswechsel-ernannt-1036827657 |
-| supply chain | OTS: Deloitte / Produktivität in der deutschen Industrie fällt gegenüber ... | https://www.finanzen.net/nachricht/aktien/ots-deloitte-produktivitaet-in-der-deutschen-industrie-faellt-gegenueber-16097480 |
-| supply chain | Produktivität in der deutschen Industrie fällt gegenüber Polen, Tschechien und Schweiz stark zurück | https://www.presseportal.de/pm/60247/6401960 |
 | Containerfracht | *(keine Treffer heute)* | -*- |
 | Seefracht | *(keine Treffer heute)* | -*- |
 | Luftfracht | Grosser Fund am Flughafen Zürich: Zoll und Polizei beschlagnahmen eine Tonne Marihuana | https://www.tagesanzeiger.ch/marihuana-zoll-findet-1000-kilo-am-flughafen-zuerich-564358308490 |
-| Lieferzeit | Autobauer: Der Elektro-Boom überfordert deutsche Hersteller | https://www.handelsblatt.com/unternehmen/industrie/autobauer-der-elektro-boom-ueberfordert-deutsche-hersteller/100268727.html |
+| Lieferzeit | *(keine Treffer heute)* | -*- |
 | Lieferkette | Anhörung im US-Senat: Huang und die „undichte“ Lieferkette | https://orf.at/stories/3450017/ |
 | Lieferkette | Nvidia-Affäre: Jensen Huang räumt Schmuggel von KI-Chips ins Ausland ein | https://www.manager-magazin.de/unternehmen/nvidia-chef-huang-geht-von-schmuggel-von-ki-chips-aus-a-ec2f631d-6123-48c9-b383-854cf4774e6c |
+| Lieferkette | Lebensmittelpreise: Linksfraktion fordert Gewinndeckel für Supermarkt-Konzerne / Fraktionschefin Heidi Reichinnek: "Konzerne nutzen Marktmacht schamlos aus" - Mogelpackungen sollen verboten werden | https://www.presseportal.de/pm/58964/6406395 |
+| Lieferkette | Cyient Semiconductors und CG Semi übernehmen die globale Marktführerschaft für in Indien hergestelltes Silizium | https://www.prnewswire.com/news-releases/cyient-semiconductors-und-cg-semi-ubernehmen-die-globale-marktfuhrerschaft-fur-in-indien-hergestelltes-silizium-302960978.html |
 | Lieferkette | Infosys und die TITAN Group gehen eine strategische Partnerschaft ein, um die KI-gesteuerte digitale Transformation schneller zu realisieren | https://www.prnewswire.com/news-releases/infosys-und-die-titan-group-gehen-eine-strategische-partnerschaft-ein-um-die-ki-gesteuerte-digitale-transformation-schneller-zu-realisieren-302960376.html |
 | Lieferkette | Silnexa Medical ernennt Rian Seger zum Chief Executive Officerstandsvorsitzenden | https://www.prnewswire.com/news-releases/silnexa-medical-ernennt-rian-seger-zum-chief-executive-officerstandsvorsitzenden-302958544.html |
 | Lieferkette | Festkörperbatterie: Autogiganten wollen raus aus Chinas Abhängigkeit | https://www.merkur.de/wirtschaft/festkoerperbatterie-autobauer-wollen-weg-von-china-94624460.html |
 | Lieferkette | Rüstungsindustrie: Steyr Motors erwartet Wachstumsschub durch US-Drohnenbauer | https://www.handelsblatt.com/unternehmen/industrie/ruestungsindustrie-steyr-motors-erwartet-wachstumsschub-durch-us-drohnenbauer/100275120.html |
-| Lieferkette | Befragung im US-Senat: Nvidia-Chef Jensen Huang geht von Schmuggel von Chips aus | https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe-a-72b10886-c387-4244-9362-237123861e48 |
-| Lieferkette | "Ich hätte vorsichtiger sein müssen": Nvidia-Chef Huang unter Druck im Senat | https://www.wallstreet-online.de/nachricht/21788198-ceo-kreuzfeuer-ich-vorsichtiger-muessen-nvidia-chef-huang-druck-senat |
-| Elektronikfertigung | *(keine Treffer heute)* | -*- |
+| Elektronikfertigung | Panasonic Rl133: Höhere Bestückungsdichte für Europas Elektronikfertigung | https://www.presseportal.de/pm/184118/6407109 |
 | Elektronikkomponent | *(keine Treffer heute)* | -*- |
-| PCB | Bayer zahlt Kansas im PCB-Streit bis zu 67 Mill. Dollar   Börsen-Zeitung | https://www.boersen-zeitung.de/unternehmen-branchen/bayer-zahlt-kansas-im-pcb-streit-bis-zu-67-mill-dollar |
-| PCB | Bayer: PCB-Klagen könnten das nächste Millionen-Risiko werden | https://www.wiwo.de/unternehmen/industrie/bayer-pcb-klagen-koennten-das-naechste-millionen-risiko-werden/100274381.html |
-| PCB | Monsanto: Bayer-Tochter zahlt im PCB-Streit bis zu 67 Millionen Dollar | https://www.wiwo.de/politik/ausland/monsanto-bayer-tochter-zahlt-im-pcb-streit-bis-zu-67-millionen-dollar/100274334.html |
-| PCB | Chemikalien: Bayer-Tochter Monsanto zahlt im PCB-Streit bis zu 67 Millionen Dollar an US-Bundesstaat | https://www.handelsblatt.com/unternehmen/chemikalien-bayer-tochter-monsanto-zahlt-im-pcb-streit-bis-zu-67-millionen-dollar-an-us-bundesstaat/100274266.html |
-| PCB | Bayer-Aktie etwas leichter: Konzern erzielt Einigung mit weiterem US-Bundesstaat | https://www.finanzen.net/nachricht/aktien/vergleichsvereinbarung-bayer-aktie-gibt-ab-millionenvergleich-im-us-rechtsstreit-um-pcb-16098118 |
+| PCB | *(keine Treffer heute)* | -*- |
 | Materialknappheit | *(keine Treffer heute)* | -*- |
