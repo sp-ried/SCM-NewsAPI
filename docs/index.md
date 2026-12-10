@@ -1,7 +1,7 @@
 # SCM News Übersicht
 # News-Übersicht
 
-*Stand: 2026-12-09 18:51 UTC*
+*Stand: 2026-12-10 20:45 UTC*
 
 | Keyword | Headline | Link |
 |---|---|---|
@@ -11,8 +11,8 @@
 | Seefracht | *(keine Treffer heute)* | -*- |
 | Luftfracht | Grosser Fund am Flughafen Zürich: Zoll und Polizei beschlagnahmen eine Tonne Marihuana | https://www.tagesanzeiger.ch/marihuana-zoll-findet-1000-kilo-am-flughafen-zuerich-564358308490 |
 | Lieferzeit | *(keine Treffer heute)* | -*- |
-| Lieferkette | Anhörung im US-Senat: Huang und die „undichte“ Lieferkette | https://orf.at/stories/3450017/ |
-| Lieferkette | Nvidia-Affäre: Jensen Huang räumt Schmuggel von KI-Chips ins Ausland ein | https://www.manager-magazin.de/unternehmen/nvidia-chef-huang-geht-von-schmuggel-von-ki-chips-aus-a-ec2f631d-6123-48c9-b383-854cf4774e6c |
+| Lieferkette | GNW-News: iPronics gewinnt Fertigungsexperten Dr. Olivier Potavin, um die OCS-Großserienproduktion für KI-Rechenzentren zu skalieren | https://www.finanzen.net/nachricht/aktien/gnw-news-ipronics-gewinnt-fertigungsexperten-dr-olivier-potavin-um-die-ocs-grossserienproduktion-fuer-ki-rechenzentren-zu-skalieren-16112530 |
+| Lieferkette | bedra treibt die Konnektivität der nächsten Generation durch innovative Hochleistungslegierungen voran | https://www.prnewswire.com/news-releases/bedra-treibt-die-konnektivitat-der-nachsten-generation-durch-innovative-hochleistungslegierungen-voran-302955585.html |
 | Lieferkette | Lebensmittelpreise: Linksfraktion fordert Gewinndeckel für Supermarkt-Konzerne / Fraktionschefin Heidi Reichinnek: "Konzerne nutzen Marktmacht schamlos aus" - Mogelpackungen sollen verboten werden | https://www.presseportal.de/pm/58964/6406395 |
 | Lieferkette | Cyient Semiconductors und CG Semi übernehmen die globale Marktführerschaft für in Indien hergestelltes Silizium | https://www.prnewswire.com/news-releases/cyient-semiconductors-und-cg-semi-ubernehmen-die-globale-marktfuhrerschaft-fur-in-indien-hergestelltes-silizium-302960978.html |
 | Lieferkette | Infosys und die TITAN Group gehen eine strategische Partnerschaft ein, um die KI-gesteuerte digitale Transformation schneller zu realisieren | https://www.prnewswire.com/news-releases/infosys-und-die-titan-group-gehen-eine-strategische-partnerschaft-ein-um-die-ki-gesteuerte-digitale-transformation-schneller-zu-realisieren-302960376.html |
