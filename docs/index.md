@@ -1,23 +1,24 @@
 # SCM News Übersicht
 # News-Übersicht
 
-*Stand: 2026-12-11 21:52 UTC*
+*Stand: 2026-12-12 20:38 UTC*
 
 | Keyword | Headline | Link |
 |---|---|---|
+| supply chain | OpenAI gründet Firma in Shanghai – obwohl ChatGPT in China nicht verfügbar ist | https://t3n.de/news/openai-china-tochter-shanghai-hardware-1778404/ |
 | supply chain | Arbonia-Aktie: Neuen operativen Leiter zum Jahreswechsel ernannt | https://www.finanzen.ch/nachrichten/aktien/arbonia-aktie-neuen-operativen-leiter-zum-jahreswechsel-ernannt-1036827657 |
 | Containerfracht | *(keine Treffer heute)* | -*- |
 | Seefracht | *(keine Treffer heute)* | -*- |
 | Luftfracht | Provinz lehnt Schiphol-Übernahme von Flughafen Maastricht ab | https://www.finanzen.net/nachricht/aktien/provinz-lehnt-schiphol-uebernahme-von-flughafen-maastricht-ab-16114768 |
 | Lieferzeit | Hochwertiges Papier hat entschieden: MYPOSTER gewinnt Fotokalender-Test von DigitalPHOTO | https://www.presseportal.de/pm/170806/6408455 |
 | Lieferkette | VW will Chips für die eigenen Autos entwickeln   Börsen-Zeitung | https://www.boersen-zeitung.de/unternehmen-branchen/vw-will-chips-fuer-die-eigenen-autos-entwickeln |
+| Lieferkette | OpenAI gründet Firma in Shanghai – obwohl ChatGPT in China nicht verfügbar ist | https://t3n.de/news/openai-china-tochter-shanghai-hardware-1778404/ |
 | Lieferkette | Lieferkettengesetz bei Rohstoffen: Warum Sorgfalt Kosten senkt | https://www.wiwo.de/politik/deutschland/lieferkettengesetz-bei-rohstoffen-warum-sorgfalt-kosten-senkt/100275745.html |
 | Lieferkette | KaarTech und Lyzr arbeiten zusammen, um gesteuerte KI-Agenten im Unternehmenskern einzusetzen | https://www.prnewswire.com/news-releases/kaartech-und-lyzr-arbeiten-zusammen-um-gesteuerte-ki-agenten-im-unternehmenskern-einzusetzen-302964608.html |
 | Lieferkette | «Micron hat eine grosse Zukunft»: Anleger setzt sechsstellig auf eine Aktie und verliert | https://www.tagesanzeiger.ch/micron-technology-klumpenrisiko-bei-ai-aktie-reduzieren-736510896538 |
 | Lieferkette | GNW-News: iPronics gewinnt Fertigungsexperten Dr. Olivier Potavin, um die OCS-Großserienproduktion für KI-Rechenzentren zu skalieren | https://www.finanzen.net/nachricht/aktien/gnw-news-ipronics-gewinnt-fertigungsexperten-dr-olivier-potavin-um-die-ocs-grossserienproduktion-fuer-ki-rechenzentren-zu-skalieren-16112530 |
 | Lieferkette | bedra treibt die Konnektivität der nächsten Generation durch innovative Hochleistungslegierungen voran | https://www.prnewswire.com/news-releases/bedra-treibt-die-konnektivitat-der-nachsten-generation-durch-innovative-hochleistungslegierungen-voran-302955585.html |
 | Lieferkette | Lebensmittelpreise: Linksfraktion fordert Gewinndeckel für Supermarkt-Konzerne / Fraktionschefin Heidi Reichinnek: "Konzerne nutzen Marktmacht schamlos aus" - Mogelpackungen sollen verboten werden | https://www.presseportal.de/pm/58964/6406395 |
-| Lieferkette | Cyient Semiconductors und CG Semi übernehmen die globale Marktführerschaft für in Indien hergestelltes Silizium | https://www.prnewswire.com/news-releases/cyient-semiconductors-und-cg-semi-ubernehmen-die-globale-marktfuhrerschaft-fur-in-indien-hergestelltes-silizium-302960978.html |
 | Elektronikfertigung | Panasonic Rl133: Höhere Bestückungsdichte für Europas Elektronikfertigung | https://www.presseportal.de/pm/184118/6407109 |
 | Elektronikkomponent | *(keine Treffer heute)* | -*- |
 | PCB | *(keine Treffer heute)* | -*- |
