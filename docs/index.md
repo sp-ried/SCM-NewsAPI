@@ -1,7 +1,7 @@
 # SCM News Übersicht
 # News-Übersicht
 
-*Stand: 2026-12-17 11:36 UTC*
+*Stand: 2026-12-18 11:11 UTC*
 
 | Keyword | Headline | Link |
 |---|---|---|
@@ -11,10 +11,11 @@
 | supply chain | Körber und Infios vereinbaren Übergang des Global-Solutions-Geschäfts - beide Unternehmen schärfen ihren strategischen Fokus | https://www.presseportal.de/pm/71329/6411451 |
 | supply chain | OpenAI gründet Firma in Shanghai – obwohl ChatGPT in China nicht verfügbar ist | https://t3n.de/news/openai-china-tochter-shanghai-hardware-1778404/ |
 | Containerfracht | Das Jahr des Gianluigi Aponte: Die Genfer Reederei MSC dominiert den Welthandel | https://www.nzz.ch/wirtschaft/msc-gianluigi-aponte-dominiert-mit-der-genfer-reederei-den-welthandel-ld.10082228 |
+| Containerfracht | Es ist klar, wie Schiffe beim Klimaschutz helfen können. Aber es wird nicht getan | https://www.nzz.ch/meinung/klimawandel-regeln-fuer-die-schifffahrt-scheitern-blamabel-ld.10090077 |
 | Seefracht | *(keine Treffer heute)* | -*- |
 | Luftfracht | Jefferies & Company Inc. mit wegweisender Analyse: So beurteilen die Experten die DHL Group (ex Deutsche Post)-Aktie | https://www.finanzen.net/nachricht/aktien/jefferies-company-inc-dhl-group-ex-deutsche-post-aktie-erhaelt-hold-16116394 |
 | Luftfracht | Provinz lehnt Schiphol-Übernahme von Flughafen Maastricht ab | https://www.finanzen.net/nachricht/aktien/provinz-lehnt-schiphol-uebernahme-von-flughafen-maastricht-ab-16114768 |
-| Lieferzeit | Hochwertiges Papier hat entschieden: MYPOSTER gewinnt Fotokalender-Test von DigitalPHOTO | https://www.presseportal.de/pm/170806/6408455 |
+| Lieferzeit | *(keine Treffer heute)* | -*- |
 | Lieferkette | Quantinuum gibt strategische Investition in Monarch Quantum bekannt, um die US-Lieferkette für Quantencomputer im Utility-Scale-Bereich zu stärken | https://www.prnewswire.com/news-releases/quantinuum-gibt-strategische-investition-in-monarch-quantum-bekannt-um-die-us-lieferkette-fur-quantencomputer-im-utility-scale-bereich-zu-starken-302967395.html |
 | Lieferkette | Angriff auf russische Raketen-Lieferkette: Ukraine meldet Treffer in Kautschukwerk Woronesch | https://www.merkur.de/politik/ukraine-meldet-angriff-auf-kautschukwerk-fuer-iskander-raketen-zr-94639416.html |
 | Lieferkette | Angriff auf russische Raketen-Lieferkette: Ukraine meldet Treffer in Kautschukwerk Woronesch | https://www.hna.de/politik/ukraine-meldet-angriff-auf-kautschukwerk-fuer-iskander-raketen-zr-94639416.html |
