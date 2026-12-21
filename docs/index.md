@@ -1,7 +1,7 @@
 # SCM News Übersicht
 # News-Übersicht
 
-*Stand: 2026-12-20 10:44 UTC*
+*Stand: 2026-12-21 12:52 UTC*
 
 | Keyword | Headline | Link |
 |---|---|---|
@@ -11,7 +11,7 @@
 | supply chain | Körber und Infios vereinbaren Übergang des Global-Solutions-Geschäfts - beide Unternehmen schärfen ihren strategischen Fokus | https://www.presseportal.de/pm/71329/6411451 |
 | Containerfracht | Es ist klar, wie Schiffe beim Klimaschutz helfen können. Aber es wird nicht getan | https://www.nzz.ch/meinung/klimawandel-regeln-fuer-die-schifffahrt-scheitern-blamabel-ld.10090077 |
 | Seefracht | *(keine Treffer heute)* | -*- |
-| Luftfracht | Jefferies & Company Inc. mit wegweisender Analyse: So beurteilen die Experten die DHL Group (ex Deutsche Post)-Aktie | https://www.finanzen.net/nachricht/aktien/jefferies-company-inc-dhl-group-ex-deutsche-post-aktie-erhaelt-hold-16116394 |
+| Luftfracht | *(keine Treffer heute)* | -*- |
 | Lieferzeit | Rüstung: Verteidigungsministerium kritisiert Rüstungsindustrie wegen Lieferzeit | https://www.zeit.de/politik/deutschland/2026-12/carsten-stawitzki-ruestungsdirektor-ruestungsindustrie-lieferverzoegerungen-management |
 | Lieferkette | Quantinuum gibt strategische Investition in Monarch Quantum bekannt, um die US-Lieferkette für Quantencomputer im Utility-Scale-Bereich zu stärken | https://www.prnewswire.com/news-releases/quantinuum-gibt-strategische-investition-in-monarch-quantum-bekannt-um-die-us-lieferkette-fur-quantencomputer-im-utility-scale-bereich-zu-starken-302967395.html |
 | Lieferkette | Angriff auf russische Raketen-Lieferkette: Ukraine meldet Treffer in Kautschukwerk Woronesch | https://www.merkur.de/politik/ukraine-meldet-angriff-auf-kautschukwerk-fuer-iskander-raketen-zr-94639416.html |
@@ -19,7 +19,6 @@
 | Lieferkette | Übernahme: US-Drohnenbauer Red Cat sichert sich Mehrheit an Steyr Motors | https://www.handelsblatt.com/unternehmen/industrie/uebernahme-us-drohnenbauer-red-cat-sichert-sich-mehrheit-an-steyr-motors/100279137.html |
 | Lieferkette | Autoindustrie: Stellantis lässt Zulieferer warten – Aktie unter Druck | https://www.handelsblatt.com/unternehmen/industrie/autoindustrie-stellantis-laesst-zulieferer-warten-aktie-unter-druck/100278591.html |
 | Lieferkette | OpenAI schlägt Alarm: Droht KI-Aktien wie Anthropic und Alphabet neuer Gegenwind? - Finanzen.net plus | https://www.finanzen.net/plus/aktien-unternehmen/brief-an-den-kongress-openai-schlaegt-alarm-droht-ki-aktien-wie-anthropic-und-alphabet-neuer-gegenwind-00-16120043/ |
-| Lieferkette | Enercon in Indien: Wie der Windriese ohne Partner neu startet | https://www.wiwo.de/unternehmen/energie/enercon-in-indien-wie-der-windriese-ohne-partner-neu-startet/100274697.html |
 | Elektronikfertigung | *(keine Treffer heute)* | -*- |
 | Elektronikkomponent | *(keine Treffer heute)* | -*- |
 | PCB | *(keine Treffer heute)* | -*- |
