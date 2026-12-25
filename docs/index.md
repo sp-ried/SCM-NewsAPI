@@ -1,12 +1,12 @@
 # SCM News Übersicht
 # News-Übersicht
 
-*Stand: 2026-12-24 12:20 UTC*
+*Stand: 2026-12-25 12:04 UTC*
 
 | Keyword | Headline | Link |
 |---|---|---|
 | supply chain | *(keine Treffer heute)* | -*- |
-| Containerfracht | Es ist klar, wie Schiffe beim Klimaschutz helfen können. Aber es wird nicht getan | https://www.nzz.ch/meinung/klimawandel-regeln-fuer-die-schifffahrt-scheitern-blamabel-ld.10090077 |
+| Containerfracht | *(keine Treffer heute)* | -*- |
 | Seefracht | *(keine Treffer heute)* | -*- |
 | Luftfracht | *(keine Treffer heute)* | -*- |
 | Lieferzeit | Rüstung: Verteidigungsministerium kritisiert Rüstungsindustrie wegen Lieferzeit | https://www.zeit.de/politik/deutschland/2026-12/carsten-stawitzki-ruestungsdirektor-ruestungsindustrie-lieferverzoegerungen-management |
