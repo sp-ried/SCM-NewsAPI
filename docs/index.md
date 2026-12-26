@@ -1,7 +1,7 @@
 # SCM News Übersicht
 # News-Übersicht
 
-*Stand: 2026-12-25 12:04 UTC*
+*Stand: 2026-12-26 11:36 UTC*
 
 | Keyword | Headline | Link |
 |---|---|---|
@@ -15,7 +15,6 @@
 | Lieferkette | Windkraft: Nordex sichert sich neuen Rekordauftrag in den USA | https://www.handelsblatt.com/unternehmen/energie/windkraft-nordex-sichert-sich-neuen-rekordauftrag-in-den-usa/100279668.html |
 | Lieferkette | Nächster KI-Coup? SAP-Aktie im Fokus wegen Übernahmeplänen | https://www.finanzen.net/nachricht/aktien/moeglicher-zukauf-sap-aktie-im-fokus-softwarekonzern-verhandelt-ueber-uebernahme-von-pigment-16128582 |
 | Lieferkette | Trump behauptet Chips kommen aus China: Taiwan reagiert auf Falschaussage – „Völlig falsch“ | https://www.merkur.de/politik/taiwanischer-beamter-trumps-chip-aeusserungen-voellig-falsch-zr-94649204.html |
-| Lieferkette | Übernahme: US-Drohnenbauer Red Cat sichert sich Mehrheit an Steyr Motors | https://www.handelsblatt.com/unternehmen/industrie/uebernahme-us-drohnenbauer-red-cat-sichert-sich-mehrheit-an-steyr-motors/100279137.html |
 | Elektronikfertigung | *(keine Treffer heute)* | -*- |
 | Elektronikkomponent | *(keine Treffer heute)* | -*- |
 | PCB | *(keine Treffer heute)* | -*- |
