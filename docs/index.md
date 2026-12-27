@@ -1,7 +1,7 @@
 # SCM News Übersicht
 # News-Übersicht
 
-*Stand: 2026-12-26 11:36 UTC*
+*Stand: 2026-12-27 11:43 UTC*
 
 | Keyword | Headline | Link |
 |---|---|---|
@@ -9,7 +9,7 @@
 | Containerfracht | *(keine Treffer heute)* | -*- |
 | Seefracht | *(keine Treffer heute)* | -*- |
 | Luftfracht | *(keine Treffer heute)* | -*- |
-| Lieferzeit | Rüstung: Verteidigungsministerium kritisiert Rüstungsindustrie wegen Lieferzeit | https://www.zeit.de/politik/deutschland/2026-12/carsten-stawitzki-ruestungsdirektor-ruestungsindustrie-lieferverzoegerungen-management |
+| Lieferzeit | *(keine Treffer heute)* | -*- |
 | Lieferkette | Nachhaltig investieren – Das EU-Grenzausgleichssystem wird ab 2028 an Bedeutung gewinnen - BNP Paribas Zertifikate | https://derivate.bnpparibas.com/service/marktberichte/nachhaltig-investieren--das-eu-grenzausgleichssystem-wird-ab-2028-an-bedeutung-gewinnen/ |
 | Lieferkette | Die hochwertige Pomelo-Industrie versüßt das Leben im Kreis Fengdu im Westen Chinas | https://www.globenewswire.com/news-release/2026/12/22/3425769/0/de/die-hochwertige-pomelo-industrie-vers%C3%BC%C3%9Ft-das-leben-im-kreis-fengdu-im-westen-chinas.html |
 | Lieferkette | Windkraft: Nordex sichert sich neuen Rekordauftrag in den USA | https://www.handelsblatt.com/unternehmen/energie/windkraft-nordex-sichert-sich-neuen-rekordauftrag-in-den-usa/100279668.html |
