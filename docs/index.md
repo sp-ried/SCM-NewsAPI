@@ -1,7 +1,7 @@
 # SCM News Übersicht
 # News-Übersicht
 
-*Stand: 2026-12-29 13:27 UTC*
+*Stand: 2026-12-30 12:44 UTC*
 
 | Keyword | Headline | Link |
 |---|---|---|
@@ -9,6 +9,7 @@
 | Containerfracht | *(keine Treffer heute)* | -*- |
 | Seefracht | *(keine Treffer heute)* | -*- |
 | Luftfracht | *(keine Treffer heute)* | -*- |
+| Lieferzeit | VW ID. Polo und Skoda Epiq sind bis 2028 ausverkauft | https://www.focus.de/auto/news/vw-id-polo-und-skoda-epiq-sind-bis-2028-ausverkauft_cfed7dd1-9313-4af1-980c-bb0a156d7b7a.html |
 | Lieferzeit | VW ID. Polo und Skoda Epiq bis 2028 ausverkauft | https://www.focus.de/auto/news/vw-id-polo-und-skoda-epiq-bis-2028-ausverkauft_cfed7dd1-9313-4af1-980c-bb0a156d7b7a.html |
 | Lieferkette | BYD rüstet Millionen Fahrzeuge kostenlos auf | https://www.finanzen.net/nachricht/zertifikate/byd-ruestet-millionen-fahrzeuge-kostenlos-auf-16136359 |
 | Lieferkette | BYD rüstet Millionen Fahrzeuge kostenlos auf | https://www.finanzen.net/nachricht/cfd/byd-ruestet-millionen-fahrzeuge-kostenlos-auf-16136361 |
