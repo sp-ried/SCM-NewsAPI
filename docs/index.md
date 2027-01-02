@@ -1,7 +1,7 @@
 # SCM News Übersicht
 # News-Übersicht
 
-*Stand: 2027-01-01 13:32 UTC*
+*Stand: 2027-01-02 12:05 UTC*
 
 | Keyword | Headline | Link |
 |---|---|---|
